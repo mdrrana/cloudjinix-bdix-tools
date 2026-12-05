@@ -221,3 +221,7 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 
 **Maintained by CloudJinix Engineering — Bangladesh BDIX Cloud Platform**  
 Website: [https://jinix.cloud](https://jinix.cloud) | Documentation: [https://jinix.cloud/docs](https://jinix.cloud) | Support: 24/7 Hotline & WhatsApp
+
+---
+
+**Maintained by [mdrrana.dev](https://mdrrana.dev) & [FiberNox Engineering](https://fibernox.com).**
