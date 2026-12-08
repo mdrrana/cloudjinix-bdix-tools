@@ -224,4 +224,4 @@ Website: [https://jinix.cloud](https://jinix.cloud) | Documentation: [https://ji
 
 ---
 
-**Maintained by [mdrrana.dev](https://mdrrana.dev) & [FiberNox Engineering](https://fibernox.com).**
+Maintained by [mdrrana.dev](https://mdrrana.dev) & [FiberNox Engineering](https://fibernox.com)
