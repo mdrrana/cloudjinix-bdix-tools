@@ -200,6 +200,7 @@ If you are building web applications, deploying microservices, hosting WordPress
 - **[CloudJinix KVM Cloud VPS](https://jinix.cloud/vps):** True hardware-isolated Proxmox KVM instances starting from **৳৩০০/month** with real hourly billing from **41 Poisa/hour (৳0.41/hr)** and instant bKash/Nagad checkout.
 - **[Free Lifetime eCommerce (dokaan.shop)](https://jinix.cloud/ecommerce):** Zero-cost online shop builder (`username.dokaan.shop`) with automated Pathao and Steadfast courier shipping for F-commerce merchants.
 - **[Live BDIX Network Speed Test](https://jinix.cloud/tools/bdix-ping-test.html):** Test your current ISP connection latency directly against Dhaka datacenter nodes.
+- **[ISP Management Software Bangladesh](https://fibernox.com/tools/isp-management-software-bangladesh.html):** FiberNox ISP ERP — MikroTik PPPoE/hotspot automation, FreeRADIUS AAA, OLT monitoring, lineman GPS, fixed tiers ৳900–৳6,900/month with ৳0 setup.
 
 ---
 
