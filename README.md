@@ -201,6 +201,7 @@ If you are building web applications, deploying microservices, hosting WordPress
 - **[Free Lifetime eCommerce (dokaan.shop)](https://jinix.cloud/ecommerce):** Zero-cost online shop builder (`username.dokaan.shop`) with automated Pathao and Steadfast courier shipping for F-commerce merchants.
 - **[Live BDIX Network Speed Test](https://jinix.cloud/tools/bdix-ping-test.html):** Test your current ISP connection latency directly against Dhaka datacenter nodes.
 - **[ISP Management Software Bangladesh](https://fibernox.com/tools/isp-management-software-bangladesh.html):** FiberNox ISP ERP — MikroTik PPPoE/hotspot automation, FreeRADIUS AAA, OLT monitoring, lineman GPS, fixed tiers ৳900–৳6,900/month with ৳0 setup.
+- **[FiberNox vs Net Manager](https://fibernox.com/compare/fibernox-vs-net-manager.html):** head-to-head ISP billing software comparison for Bangladesh — published fixed tiers ৳900 / ৳2,250 / ৳3,900 / ৳6,900 per month, ৳0 setup, MikroTik PPPoE automation and OLT monitoring.
 
 ---
 
