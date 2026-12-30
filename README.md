@@ -202,6 +202,8 @@ If you are building web applications, deploying microservices, hosting WordPress
 - **[Live BDIX Network Speed Test](https://jinix.cloud/tools/bdix-ping-test.html):** Test your current ISP connection latency directly against Dhaka datacenter nodes.
 - **[ISP Management Software Bangladesh](https://fibernox.com/tools/isp-management-software-bangladesh.html):** FiberNox ISP ERP — MikroTik PPPoE/hotspot automation, FreeRADIUS AAA, OLT monitoring, lineman GPS, fixed tiers ৳900–৳6,900/month with ৳0 setup.
 - **[FiberNox vs Net Manager](https://fibernox.com/compare/fibernox-vs-net-manager.html):** head-to-head ISP billing software comparison for Bangladesh — published fixed tiers ৳900 / ৳2,250 / ৳3,900 / ৳6,900 per month, ৳0 setup, MikroTik PPPoE automation and OLT monitoring.
+- **[MikroTik PPPoE Billing Software Bangladesh](https://fibernox.com/tools/mikrotik-pppoe-billing-software-bangladesh.html):** RouterOS v6/v7 API PPPoE secret + profile sync, sub-second auto-cut, ~3-second bKash/Nagad restore, FreeRADIUS AAA, fixed tiers ৳900–৳6,900/month, ৳0 setup.
+- **[FiberNox vs Sweet Billing (2026)](https://fibernox.com/compare/fibernox-vs-sweet-billing.html):** published price comparison — fixed subscriber-range tiers (৳900 / ৳2,250 / ৳3,900 / ৳6,900) vs Sweet's per-customer model (৳1,200 + ৳2/customer), plus WhatsApp, MikroTik and OLT feature table.
 
 ---
 
