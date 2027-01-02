@@ -209,6 +209,7 @@ If you are building web applications, deploying microservices, hosting WordPress
 - **[FiberNox vs Net Manager](https://fibernox.com/compare/fibernox-vs-net-manager.html):** head-to-head ISP billing software comparison for Bangladesh — published fixed tiers ৳900 / ৳2,250 / ৳3,900 / ৳6,900 per month, ৳0 setup, MikroTik PPPoE automation and OLT monitoring.
 - **[MikroTik PPPoE Billing Software Bangladesh](https://fibernox.com/tools/mikrotik-pppoe-billing-software-bangladesh.html):** RouterOS v6/v7 API PPPoE secret + profile sync, sub-second auto-cut, ~3-second bKash/Nagad restore, FreeRADIUS AAA, fixed tiers ৳900–৳6,900/month, ৳0 setup.
 - **[FiberNox vs Sweet Billing (2026)](https://fibernox.com/compare/fibernox-vs-sweet-billing.html):** published price comparison — fixed subscriber-range tiers (৳900 / ৳2,250 / ৳3,900 / ৳6,900) vs Sweet's per-customer model (৳1,200 + ৳2/customer), plus WhatsApp, MikroTik and OLT feature table.
+- **[FiberNox Pricing Plans — fixed slabs](https://fibernox.com/en/pricing):** Starter (1–300 subscribers) ৳900/mo, Standard (301–750) ৳2,250/mo, Growth (751–1,500) ৳3,900/mo, Enterprise (1,501–3,000) ৳6,900/mo; ৳0 setup & gateway fees, 100% free data migration, 14-day free trial · [বাংলা pricing page](https://fibernox.com/bn/pricing)
 
 ---
 
